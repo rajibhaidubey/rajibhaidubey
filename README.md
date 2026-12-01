@@ -1,36 +1,91 @@
-<h1 align="center">Hi 👋, I'm Rajibhai .H. Dubey Gondia IT</h1>
-<h3 align="center">A passionate Tech Enthusiasm</h3>
+# 👋 Hey there! I'm Rajibhai H. Dubey
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rajibhaidubey&label=Profile%20views&color=0e75b6&style=flat" alt="rajibhaidubey" /> </p>
+\<h3 align="center">💻 Computer Science Student | Full-Stack Developer | Tech Enthusiast\</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rajibhaidubey" alt="rajibhaidubey" /></a> </p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Reality;Exploring+Full+Stack+Development;Learning+Ethical+Hacking;Always+Learning+Something+New](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Reality;Exploring+Full+Stack+Development;Learning+Ethical+Hacking;Always+Learning+Something+New)!" alt="Typing SVG" /> \</p>
 
-- 🔭 I’m currently working on [Mediswift](https://github.com/rajibhaidubey/mediswift)
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=rajibhaidubey&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=rajibhaidubey\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/rajibhaidubey?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/rajibhaidubey?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />   \<img src="[https://img.shields.io/github/repos/rajibhaidubey?label=Public%20Repos&style=for-the-badge&color=brightgreen](https://img.shields.io/github/repos/rajibhaidubey?label=Public%20Repos\&style=for-the-badge\&color=brightgreen)" alt="Public Repositories" /> \</p>
 
-- 🌱 I’m currently learning **Ethical Hacking**
+---
 
-- 👯 I’m looking to collaborate on [Nisarate](https://github.com/vedikamotghare0807-ui/NISARATE)
+## 🚀 About Me
 
-- 🤝 I’m looking for help with [SmartOPD](https://github.com/ritesheklare-7/SmartOPD)
+Hello! I'm **Rajibhai H. Dubey**, a passionate technology enthusiast and Computer Science student from Maharashtra, India.
 
-- 💬 Ask me about **Java, DSA, Full Stack Development**
+I enjoy transforming ideas into practical applications, exploring new technologies, solving problems, and continuously improving my development skills.
 
-- 📫 How to reach me **rajidubey73@gmail.com**
+- 🔭 Currently working on [**Mediswift**](https://github.com/rajibhaidubey/mediswift)
+- 🌱 Currently learning **Ethical Hacking & Cybersecurity**
+- 👯 Looking to collaborate on [**Nisarate**](https://github.com/vedikamotghare0807-ui/NISARATE)
+- 🤝 Looking for collaboration and support on [**SmartOPD**](https://github.com/ritesheklare-7/SmartOPD)
+- 💬 Ask me about **Java, Data Structures & Algorithms, and Full-Stack Development**
+- 🎯 Interested in **Software Development, Cybersecurity, and Open Source**
+- 📫 Reach me at [**rajidubey73@gmail.com**](mailto\:rajidubey73@gmail.com)
+- ⚡ Fun fact: I'm also a **Content Creator**, music lover, and curious explorer!
 
-- ⚡ Fun fact **I am a Content Creator**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rajibhai-dubey" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rajibhai-dubey" height="30" width="40" /></a>
-<a href="https://instagram.com/rajidubey05" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rajidubey05" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/rajix0.2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rajix0.2" height="30" width="40" /></a>
-</p>
+## 🌐 Connect With Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> </p>
+\<p align="center">   \<a href="[https://linkedin.com/in/rajibhai-dubey](https://linkedin.com/in/rajibhai-dubey)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://instagram.com/rajidubey05](https://instagram.com/rajidubey05)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>   \<a href="[https://www.youtube.com/c/rajix0.2](https://www.youtube.com/c/rajix0.2)">     \<img src="[https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube"/>   \</a>   \<a href="mailto\:rajidubey73\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a> \</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rajibhaidubey&show_icons=true&locale=en&layout=compact" alt="rajibhaidubey" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rajibhaidubey&show_icons=true&locale=en" alt="rajibhaidubey" /></p>
+## 🛠️ Languages & Technologies
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rajibhaidubey&" alt="rajibhaidubey" /></p>
+### Programming Languages
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python](https://skillicons.dev/icons?i=c,cpp,java,python)" alt="Programming Languages"/> \</p>
+
+### Web & App Development
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,android](https://skillicons.dev/icons?i=html,css,js,react,angular,nodejs,android)" alt="Web and App Development"/> \</p>
+
+### Tools, Platforms & Databases
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,firebase,figma,linux,mysql,arduino](https://skillicons.dev/icons?i=git,github,firebase,figma,linux,mysql,arduino)" alt="Tools and Platforms"/> \</p>
+
+---
+
+## 🚀 Featured Projects
+
+\<p align="center">   \<a href="[https://github.com/rajibhaidubey/mediswift](https://github.com/rajibhaidubey/mediswift)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey&repo=mediswift&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey\&repo=mediswift\&theme=tokyonight\&hide_border=true)" alt="Mediswift"/>   \</a>   \<a href="[https://github.com/rajibhaidubey/rajiportfolio](https://github.com/rajibhaidubey/rajiportfolio)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey&repo=rajiportfolio&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey\&repo=rajiportfolio\&theme=tokyonight\&hide_border=true)" alt="Portfolio"/>   \</a> \</p>
+
+\<p align="center">   \<a href="[https://github.com/rajibhaidubey/Raji-s_Calculator](https://github.com/rajibhaidubey/Raji-s_Calculator)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey&repo=Raji-s_Calculator&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=rajibhaidubey\&repo=Raji-s_Calculator\&theme=tokyonight\&hide_border=true)" alt="Calculator"/>   \</a> \</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rajibhaidubey&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rajibhaidubey\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
+\</p>
+
+### ⭐ Contributions & Streak
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=rajibhaidubey&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=rajibhaidubey\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+
+### 📈 Contribution Activity & Commit Graph
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/>
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=rajibhaidubey&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=2&column=4](https://github-profile-trophy.vercel.app/?username=rajibhaidubey\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&row=2\&column=4)" width="100%" alt="GitHub Trophies"/> \</p>
+
+---
+
+## 💡 My Developer Philosophy
+
+\<p align="center">   \<i>"Great things are built one line of code at a time."\</i> \</p>
+
+\<p align="center">   💻 Code • 🚀 Create • 🔍 Explore • 📚 Learn • 🤝 Collaborate \</p>
+
+\<p align="center">   \<b>Thanks for visiting my profile! Let's build something amazing together. ✨\</b> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" alt="Footer"/> \</p>
