@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Rajibhai .H. Dubey Gondia IT</h1>
+<h1 align="center">Hi 👋, I'm Rajibhai .H. Dubey</h1>
 <h3 align="center">A passionate Tech Enthusiasm</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rajibhaidubey&label=Profile%20views&color=0e75b6&style=flat" alt="rajibhaidubey" /> </p>
