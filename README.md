@@ -57,10 +57,7 @@ I enjoy transforming ideas into practical applications, exploring new technologi
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rajibhaidubey&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rajibhaidubey\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/>
-\</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rajibhaidubey&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=rajibhaidubey\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rajibhaidubey\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Top Languages"/> \</p>
 
 ### ⭐ Contributions & Streak
 
@@ -68,9 +65,7 @@ I enjoy transforming ideas into practical applications, exploring new technologi
 
 ### 📈 Contribution Activity & Commit Graph
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=rajibhaidubey\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="GitHub Activity Graph"/> \</p>
 
 ---
 
